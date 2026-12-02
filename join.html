@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>انضم للفريق · مُلّاك</title>
+<style>
+  :root { --bg:#F5EDE0; --card:#FFF9F1; --ink:#3B2A1E; --muted:#8A6E55; --navy:#14213D; --gold:#D9B66A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1B1511; --card:#2A2019; --ink:#F3E9DA; --muted:#BBA389; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font: 17px/1.7 -apple-system, "SF Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif; }
+  header { background:var(--navy); color:#fff; padding:40px 16px 56px; text-align:center; }
+  header h1 { margin:0; font-size:34px; }
+  header p { margin:4px 0 0; color:var(--gold); }
+  main { max-width:520px; margin:-32px auto 40px; padding:0 16px; }
+  section { background:var(--card); border-radius:20px; padding:22px; margin-bottom:14px; text-align:center; }
+  .code { font: 700 40px/1.2 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing:6px; direction:ltr; margin:10px 0 4px; }
+  .muted { color:var(--muted); font-size:15px; }
+  .button { display:block; margin-top:12px; padding:14px 18px; border-radius:16px; text-decoration:none; font-weight:700; font-size:18px; border:0; width:100%; cursor:pointer; font-family:inherit; }
+  .main { background:var(--navy); color:var(--gold); }
+  .outline { background:transparent; color:var(--ink); border:1.5px solid #8A6E5555; }
+  ol { text-align:right; margin:8px 0 0; padding-right:22px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>مُلّاك</h1>
+  <p>دعوة لفريق الدفتر</p>
+</header>
+<main>
+  <section>
+    <p id="intro">انضم لدفتر العقارات في مُلّاك، وتشتغلون عليه سوا من جوالاتكم.</p>
+    <div id="codeBox" hidden>
+      <div class="muted">رمز الانضمام</div>
+      <div class="code" id="code"></div>
+      <div class="muted">ينتهي بعد يومين</div>
+    </div>
+    <a class="button main" id="open" href="mullak://join">افتح في مُلّاك</a>
+    <a class="button outline" href="https://apps.apple.com/sa/app/id6834990794">ما عندي التطبيق: حمّله</a>
+  </section>
+  <section>
+    <ol>
+      <li>حمّل مُلّاك من المتجر وسجّل دخولك.</li>
+      <li>ارجع لهالصفحة واضغط «افتح في مُلّاك».</li>
+      <li>اضغط «انضم» ويطلع لك الدفتر.</li>
+    </ol>
+    <p class="muted" id="manual" hidden>أو من داخل التطبيق: الإعدادات ← فريق الدفتر ← «عندي رمز».</p>
+  </section>
+</main>
+<script>
+  // الرمز في آخر الرابط بعد # (ما يوصل لأي سيرفر)
+  var code = (location.hash || "").replace("#", "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
+  if (code.length === 6) {
+    document.getElementById("code").textContent = code;
+    document.getElementById("codeBox").hidden = false;
+    document.getElementById("manual").hidden = false;
+    document.getElementById("open").href = "mullak://join?code=" + code;
+  }
+</script>
+</body>
+</html>
