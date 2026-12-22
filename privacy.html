@@ -30,14 +30,15 @@
 </header>
 <main>
   <section>
-    <p class="muted">آخر تحديث: ديسمبر 2026</p>
-    <p>تطبيق <strong>مُلّاك</strong> دفتر للمالك: يساعدك تتابع عقاراتك وعقود الإيجار والدفعات والمصاريف. نجمع بس اللي يحتاجه التطبيق عشان يشتغل: حسابك، ودفترك اللي تدخله أنت. وما نستخدمها لإعلانات ولا نبيعها ولا نشاركها.</p>
+    <p class="muted">آخر تحديث: 22 ديسمبر 2026</p>
+    <p>تطبيق <strong>مُلّاك</strong> دفتر للمالك: يساعدك تتابع عقاراتك وعقود الإيجار والدفعات والمصاريف. نجمع بس اللي يحتاجه التطبيق عشان يشتغل: حسابك، ودفترك اللي تدخله أنت. وما نستخدمها لإعلانات ولا نبيعها. والشركات اللي تشغّل خدماتنا (مثل Google وCloudflare) مذكورة تحت، وتعالج البيانات نيابة عنا بس.</p>
   </section>
 
   <section>
     <h2>البيانات اللي يحفظها التطبيق</h2>
     <ul>
       <li>العقارات والوحدات، وأسماء المستأجرين وجوالاتهم وأرقام هوياتهم إذا أضفتها، والعقود والدفعات والمصاريف وصور الفواتير.</li>
+      <li>لو تدير عقارات لملاك: أسماؤهم وجوالاتهم، ورقم الهوية والآيبان إذا أضفتهم، وتحويلاتك لهم. تنحفظ مع دفترك.</li>
       <li>طلبات الصيانة، وقراءات العدادات وصورها، وملفات المستأجر اللي تضيفها (مثل صورة الهوية أو العقد الموقّع).</li>
       <li>هذي البيانات تنحفظ <strong>على جهازك</strong>، وتتزامن مع <strong>دفترك في حسابك على مُلّاك</strong> عشان توصلها من أجهزتك الثانية ويشتغل عليها فريقك.</li>
       <li>الدفتر محفوظ في قاعدة بيانات Google Cloud (Firebase) <strong>داخل السعودية (منطقة الدمام)</strong>، ومشفّر وهو يتنقل وهو محفوظ.</li>
@@ -57,31 +58,43 @@
     <ul>
       <li>عشان تستخدم مُلّاك تسوّي حساب بإيميلك، أو بحساب Apple، أو بحساب Google. نحفظ اسمك وإيميلك وطريقة الدخول، عشان ندخّلك ونربطك بدفترك وفريقك.</li>
       <li>إذا دخلت بحساب Apple واخترت تخفي إيميلك، يوصلنا الإيميل البديل اللي تعطيه Apple بس.</li>
+      <li>خدمة تسجيل الدخول (Firebase Authentication من Google) تشتغل من مراكز بيانات <strong>في أمريكا</strong>. فيها إيميلك واسمك وطريقة دخولك، وتسجّل عنوان الإنترنت (IP) ونوع الجهاز أو المتصفح لحماية الحساب.</li>
       <li>كلمة المرور ما نشوفها ولا نحفظها: Firebase Authentication من Google هي اللي تتحقق منها.</li>
       <li>لما تدعو أحد لفريقك بإيميله، نحفظ الدعوة (إيميله ودوره) لين يقبلها أو تنتهي بعد ٣٠ يوم.</li>
-      <li>عشان نعرف وين ينتشر مُلّاك، يكتب الموقع في وثيقة دفترك (داخل السعودية) أسماء المدن اللي فيها عقاراتك وكم عقار في كل مدينة، بدون عناوين ولا أحياء ولا أي تفاصيل ثانية. نشوفها إحنا بس كأرقام مجمّعة، وتنحذف مع حسابك.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>اللي نعرفه عن استخدامك</h2>
+    <ul>
+      <li>عشان نعرف وين يوقف الناس ونساعدهم، نحفظ في وثيقة دفترك (داخل السعودية) تاريخ أول مرة سوّيت فيها كل خطوة: أضفت عقار، سجّلت عقد، سجّلت سداد، فتحت التطبيق، وفتحت الموقع. <strong>تواريخ بس</strong>، بدون أسماء ولا مبالغ ولا تفاصيل.</li>
+      <li>عشان نعرف وين ينتشر مُلّاك، يكتب الموقع في وثيقة دفترك (داخل السعودية) أسماء المدن اللي فيها عقاراتك وكم عقار في كل مدينة، بدون عناوين ولا أحياء ولا أي تفاصيل ثانية. نشوفها إحنا بس، وتنحذف مع حسابك.</li>
+      <li>اللي نشوفه عن حسابك في صفحة الإدارة: إيميلك واسمك أو اسم مكتبك، وعدد فريقك، وباقتك وتواريخها وسجل اشتراكك من الموقع، وتواريخ هالخطوات، والمدن. وممكن نراسلك على إيميلك لو وقفت في خطوة.</li>
+      <li>هالبيانات تنحذف مع حذف حسابك (وسجل الدفع يبقى مثل ما هو مكتوب في «حذف البيانات»).</li>
+      <li>المتصفح يحفظ على جهازك تفضيلاتك (اللغة والمظهر) ونسخة من دفترك عشان يفتح الموقع بسرعة. نسخة الدفتر تنمسح لما تسجّل خروج.</li>
     </ul>
   </section>
 
   <section>
     <h2>اللي ما نسويه</h2>
     <ul>
-      <li>ما نجمع بيانات عن استخدامك للتطبيق.</li>
-      <li>ما فيه إعلانات، ولا تتبّع، ولا أدوات تحليل، ولا بيع أو مشاركة بيانات مع أي أحد.</li>
-      <li>ما نستخدم بيانات دفترك لأي شي غير تشغيل التطبيق لك ولفريقك.</li>
+      <li>ما فيه إعلانات، ولا أدوات تحليل من شركات ثانية، ولا تتبّع لك في مواقع أو تطبيقات ثانية.</li>
+      <li>ما نبيع بياناتك ولا نعطيها لأحد يستخدمها لنفسه.</li>
+      <li>ما نستخدم اللي تكتبه في دفترك (المستأجرين، العقود، المبالغ) لأي شي غير تشغيل مُلّاك لك ولفريقك.</li>
     </ul>
   </section>
 
   <section>
     <h2>بيانات المستأجرين</h2>
-    <p>أنت المسؤول عن بيانات مستأجرينك اللي تدخلها في التطبيق. نوصيك تضيف بس اللي تحتاجه لإدارة العقد، وتحذف بيانات المستأجر لما ما تحتاجها.</p>
+    <p>أنت المسؤول عن بيانات مستأجرينك وملاكك اللي تدخلها، وإحنا نعالجها نيابة عنك عشان يشتغل دفترك بس. لو طلب مستأجر بياناته أو تصحيحها أو حذفها، يطلبها منك، ولو راسلنا نوصّل طلبه لك. نوصيك تضيف بس اللي تحتاجه لإدارة العقد، وتحذف بيانات المستأجر لما ما تحتاجها.</p>
   </section>
 
   <section>
     <h2>قراءة العقود ورسائل البنك</h2>
     <ul>
       <li>لما تختار ملف عقد أو صورته عشان نعبّي بياناته، القراءة تصير <strong>على جهازك</strong> بأدوات Apple، وما يطلع الملف لأي مكان.</li>
-      <li>لما تلصق رسالة حوالة من البنك، نقرأ منها المبلغ والتاريخ واسم المحوّل <strong>على جهازك</strong> عشان نقترح الدفعة. التطبيق ما يقرأ رسائلك بنفسه، يشوف بس النص اللي تلصقه.</li>
+      <li>لما تلصق رسالة حوالة من البنك، نقرأ منها المبلغ والتاريخ واسم المحوّل <strong>على جهازك</strong> عشان نقترح الدفعة. وما نقدر نفتح تطبيق الرسائل بنفسنا.</li>
+      <li>التسجيل التلقائي (اختياري، في تطبيق الآيفون وباقة الاحترافية وأعلى): لو سوّيت أتمتة في تطبيق «الاختصارات» من Apple، جوالك يرسل لمُلّاك نص الرسائل اللي تطابق الكلمة اللي اخترتها. نقراها <strong>على جهازك</strong>: لو طابقت دفعة نسجّل السداد في دفترك ونعطيك تنبيه، ولو ما تأكدنا تبقى على جهازك لين تأكدها. توقفها متى ما بغيت بحذف الأتمتة.</li>
       <li>لما تختار صورة حوالة أو فاتورة مصروف، نقرأ منها المبلغ والتاريخ والاسم <strong>على جهازك</strong>، وما تنرسل لأحد عشان تنقرا. صورة الفاتورة تنحفظ مع المصروف في دفترك مثل باقي بياناتك.</li>
     </ul>
   </section>
@@ -96,6 +109,7 @@
     <ul>
       <li>تنبيهات الدفعات إشعارات محلية تطلع من جهازك نفسه.</li>
       <li>تنبيهات تعديلات الفريق: لما أحد في فريقك يعدّل الدفتر، التطبيق يرسل نص التنبيه (مثل «فلان سجّل سداد») لخادمنا على Cloudflare، وهو يوصله لأجهزة الفريق عن طريق خدمة إشعارات Apple وما يحفظه. وعشان كذا نحفظ في الدفتر رمز الإشعارات لكل جهاز، وينحذف لما يطلع الجهاز من الدفتر. وتقدر توقف إشعارات مُلّاك من إعدادات الجوال.</li>
+      <li>ملخص اليوم (اختياري، باقة المكاتب): لو فعّلته، خادمنا يحسب كل ليلة من دفترك عدد سدادات اليوم ومصاريفه ومبالغها وعدد الطلبات والمهام، ويرسلها إشعار لأجهزتك. الحسبة آلية، وما نحفظ منها إلا إن ملخص اليوم انرسل.</li>
       <li>قفل Face ID يتم عن طريق نظام الجوال، وما يوصلنا أي شي من بيانات وجهك أو بصمتك.</li>
       <li>الكاميرا تُستخدم بس لما تختار تصوّر فاتورة أو مستند أو عداد، والصورة تنحفظ مع السجل نفسه. ومن الصور نوصل بس للصورة اللي تختارها.</li>
       <li>أوامر Siri يفهمها نظام Apple، والتطبيق يرد عليها من بيانات دفترك اللي على جهازك. وقبل ما يقول أي مبلغ يطلب فتح قفل الجوال.</li>
@@ -107,6 +121,7 @@
     <h2>الاشتراكات</h2>
     <p>الاشتراك من التطبيق: الشراء والتجديد والإلغاء تتم عن طريق Apple. ما يوصلنا اسمك ولا بيانات الدفع. ونحفظ في دفترك باقتك ومتى تتجدد بس، عشان تطلع لك على كل أجهزتك ولفريقك. وعشان نتأكد إن الاشتراك صحيح ولحساب واحد، التطبيق يرسل إثبات الشراء الموقّع من Apple لخادمنا على Cloudflare، ونحفظ منه رقم الاشتراك والباقة ومتى تنتهي، مربوطة بحسابك، وينحذف مع حذف حسابك. وApple نفسها تخبّر خادمنا لما يصير شي في الاشتراك (اشتراك جديد، تجديد، إلغاء، استرداد مبلغ) برقم الاشتراك والباقة وتواريخه وسعره والدولة، بدون اسمك ولا إيميلك، ونستخدمها عشان نعرف عدد المشتركين.</p>
     <p>الاشتراك بالتحويل البنكي من الموقع: طلب الاشتراك يحفظ إيميلك واسمك أو اسم مكتبك والباقة والمبلغ. وبعد التفعيل نحتفظ بسجل التحويل (الإيميل، الاسم أو اسم المكتب، الباقة، المبلغ، التاريخ) كسجل محاسبي. التحويل نفسه يتم من بنكك مباشرة، والموقع ما يطلب رقم حسابك البنكي ولا بطاقتك ولا يحفظهم.</p>
+    <p>الدفع بالبطاقة في الموقع: ما هو مفتوح للحين. لما ينفتح يتم عن طريق شركة <a href="https://moyasar.com">ميسّر</a>، وهي اللي تعالج بيانات بطاقتك. يوصلنا منها رقم العملية ومبلغها ونوع البطاقة وآخر 4 أرقام منها، ونحفظها مع إيميلك واسمك أو اسم مكتبك والباقة كسجل محاسبي. رقم البطاقة كامل ما يوصل خادمنا ولا نحفظه.</p>
     <p>التجربة المجانية في الموقع: نحفظ تاريخ بدايتها بس، عشان ما تتكرر.</p>
   </section>
 
@@ -115,39 +130,74 @@
     <ul>
       <li>تقدر تحذف أي عقار أو وحدة أو عقد أو مصروف من داخل التطبيق، وينحذف من دفترك في الحساب بعد.</li>
       <li><strong>حذف الحساب:</strong> من داخل التطبيق: الإعدادات ← «احذف حسابي»، أو من الموقع: «احذف الحساب» تحت القائمة. ينحذف حسابك ودفترك كامل من خوادمنا نهائياً، ومعه صوره وملفاته اللي في Cloudflare، وإذا كنت عضو في فريق غيرك تطلع منه (ودفتر صاحب الفريق يبقى له).</li>
-      <li>اللي يبقى بعد حذف الحساب: تاريخ بداية تجربتك المجانية في الموقع، وسجل تحويلك البنكي لو اشتركت بالتحويل (الإيميل، الاسم أو اسم المكتب، الباقة، المبلغ، التاريخ) كسجل محاسبي.</li>
+      <li>اللي يبقى بعد حذف الحساب: تاريخ بداية تجربتك المجانية في الموقع، وسجل دفعك لو اشتركت من الموقع (الإيميل، الاسم أو اسم المكتب، الباقة، المبلغ، التاريخ) كسجل محاسبي للمدة اللي تطلبها الأنظمة، وسجل اشتراك App Store اللي يوصلنا من Apple، وما فيه اسمك ولا إيميلك.</li>
+      <li>بيانات الدخول عند Google تنحذف من أنظمتها ونسخها الاحتياطية خلال 180 يوم من حذف الحساب.</li>
       <li>إذا حذفت التطبيق تنحذف بياناته من الجهاز، ويبقى دفترك في حسابك لين تحذف الحساب.</li>
       <li>إذا كانت عندك بيانات قديمة في iCloud من نسخ مُلّاك السابقة: إعدادات الجوال ← اسمك ← iCloud ← إدارة مساحة الحساب ← مُلّاك ← حذف البيانات.</li>
     </ul>
   </section>
 
   <section>
+    <h2>لو تواصلنا معك وما عندك حساب</h2>
+    <ul>
+      <li>نبحث في خرائط Google عن مكاتب العقار وإدارات الأملاك والمجمعات والعمائر المعروضة، عشان نعرّفهم بمُلّاك. نحفظ من المنشور هناك: الاسم والعنوان والجوال والموقع والتقييم، وملاحظة عن التواصل. تنحفظ في Cloudflare R2 <strong>خارج السعودية</strong>، ونشوفها إحنا بس.</li>
+      <li>اللي ما نتواصل معه خلال 30 يوم نمسح بياناته، ويبقى رقم المكان في الخرائط بس عشان ما ينضاف مرة ثانية.</li>
+      <li>ما تبي نراسلك؟ رد علينا أو راسلنا على الإيميل تحت، ونوقف التواصل ونحذف بياناتك.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>على أي أساس نستخدم بياناتك</h2>
+    <ul>
+      <li>حسابك ودفترك واشتراكك: عشان ننفّذ اتفاقنا معك ونقدّم لك الخدمة.</li>
+      <li>سجل الدفع: التزام محاسبي ونظامي.</li>
+      <li>تواريخ الخطوات والمدن وحماية الحساب: مصلحتنا المشروعة في تحسين مُلّاك وحمايته.</li>
+      <li>الأشياء الاختيارية (رابط المستأجر، التسجيل التلقائي، ملخص اليوم): باختيارك، وتوقفها متى ما بغيت.</li>
+    </ul>
+    <p>نحتفظ ببيانات حسابك ودفترك لين تحذفها أو تحذف حسابك.</p>
+  </section>
+
+  <section>
+    <h2>حقوقك</h2>
+    <p>لك حسب نظام حماية البيانات الشخصية في السعودية: تعرف وش عندنا عنك وليش، وتطلب نسخة منها، وتصحّحها، وتطلب حذفها، وتسحب موافقتك. راسلنا من إيميل حسابك، ونرد خلال 30 يوم. ولو ما رضيت بردنا، تقدر تشتكي للهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).</p>
+  </section>
+
+  <section>
     <h2>التواصل</h2>
-    <p>لأي سؤال عن الخصوصية: <a href="mailto:mullak0609@gmail.com">mullak0609@gmail.com</a></p>
+    <p>لأي سؤال أو طلب عن الخصوصية: <a href="mailto:mullak0609@gmail.com">mullak0609@gmail.com</a></p>
   </section>
 
   <section class="en">
     <h2>Privacy Policy (English)</h2>
-    <p class="muted">Last updated: December 2026</p>
+    <p class="muted">Last updated: 22 December 2026</p>
     <p>Mullak collects only what it needs to work: your account and the ledger you enter. Everything you enter (properties, units, tenants and their phone numbers or IDs, leases, payments, expenses, maintenance requests, meter readings, tenant documents and photos) is stored on your device and synced to <strong>your ledger in your Mullak account</strong>.</p>
     <ul>
       <li>Your ledger is stored in Google Cloud (Firebase) <strong>in Saudi Arabia (Dammam region)</strong>, encrypted in transit and at rest. Only you and the people you invite to your team can read or edit it, according to their role. We do not access your ledger unless you ask us for help and agree. Google processes the data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>.</li>
+      <li>If you manage property for owners: their names and phone numbers, their ID number and IBAN if you add them, and your transfers to them are stored with your ledger.</li>
       <li>Photos and files (receipts, contracts, maintenance and meter photos, tenant documents) are stored in Cloudflare R2, <strong>in data centers outside Saudi Arabia</strong>, encrypted in transit and at rest. They are served only through our server after it checks that you are on the ledger's team. Cloudflare processes them on our behalf under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</li>
       <li>Your name or office name on documents (optional): stored with your ledger (in Saudi Arabia) and shown instead of «Mullak» on receipts and printed papers, to you and your team, and on the tenant page if you turn it on.</li>
       <li>Office identity (optional, from the website on the Offices plan): your office logo, commercial registration number, FAL license number and city are stored with your ledger (in Saudi Arabia) and shown to you and your team on receipts and printed papers.</li>
       <li>Tenant page link (optional, from the website): if you turn it on for a lease, a copy of that page's data (tenant name, unit and property, the lease's dates, rent, deposit and Ejar contract number if recorded, its payments and their status, and the landlord's or office's name and mobile if you entered them) is stored in Cloudflare R2 <strong>outside Saudi Arabia</strong>, and anyone who has the link can view it without signing in. Turning the link off in the same window deletes the copy; it is also deleted when you delete your account.</li>
       <li>Maintenance reports from the tenant link (optional; you can turn them off in the link window): the tenant sends the kind of fault, a description and, if they want, a photo from their page without signing in. The report and its photo are stored in Cloudflare R2 <strong>outside Saudi Arabia</strong> until you add it to your maintenance requests or dismiss it; a dismissed report is deleted with its photo. A report you add stays on the tenant's page with its status for 4 months and is then deleted there (the maintenance request stays in your ledger). So that you get an instant notification of a report, our server keeps a copy of the push tokens of your devices and of your editing teammates' devices, with each device's language; it is deleted when you delete your account.</li>
       <li>Owner link (optional, from the website on the Offices plan): if you turn it on for an owner whose property you manage, a copy of that page's data (the owner's name, their properties and how many units are rented, and the statement of the last months: rent collected by unit and date, expenses with the descriptions you wrote, the office fee, transfers to them with their notes and what remains, and the office's name and mobile if you entered them) is stored in Cloudflare R2 <strong>outside Saudi Arabia</strong>, and anyone who has the link can view it without signing in. It holds no tenant names, and not the owner's ID or IBAN. Turning the link off deletes the copy; it is also deleted when you delete your account.</li>
-      <li>Account: you sign up with email, Sign in with Apple, or Google. We store your name, email and sign-in method. Passwords are handled by Firebase Authentication; we never see them. Team invites store the invitee's email and role until accepted or expired (30 days).</li>
-      <li>To see where Mullak is used, the website writes into your ledger document (in Saudi Arabia) the names of the cities your properties are in and how many properties are in each, with no addresses, districts or other details. Only we see them, as combined numbers, and they are deleted with your account.</li>
-      <li>No ads, analytics, tracking, or data sharing or selling. Your data is used only to run the app for you and your team.</li>
+      <li>Account: you sign up with email, Sign in with Apple, or Google. We store your name, email and sign-in method. The sign-in service (Firebase Authentication by Google) runs from data centers <strong>in the United States</strong>; it holds your email, name and sign-in method, and logs your IP address and device or browser type to protect the account. We never see your password. Team invites store the invitee's email and role until accepted or expired (30 days).</li>
+      <li>What we know about your use: to see where people get stuck and help them, we store in your ledger document (in Saudi Arabia) the date you first did each step: added a property, recorded a lease, recorded a payment, opened the app, opened the website. <strong>Dates only</strong>, no names, amounts or details. On our admin page we see your email, your name or office name, how many people are on your team, your plan, its dates and your website payment record, these step dates and the cities below, and we may email you if you got stuck. They are deleted with your account, except the payment record.</li>
+      <li>Your browser keeps your preferences (language and appearance) and a copy of your ledger on your device so the website opens fast. The ledger copy is erased when you sign out.</li>
+      <li>To see where Mullak is used, the website writes into your ledger document (in Saudi Arabia) the names of the cities your properties are in and how many properties are in each, with no addresses, districts or other details. Only we see them, and they are deleted with your account.</li>
+      <li>No ads, no third-party analytics tools, and no tracking across other sites or apps. We do not sell your data or give it to anyone to use for themselves. What you write in your ledger (tenants, leases, amounts) is used only to run Mullak for you and your team.</li>
       <li>Sharing (WhatsApp reminders, PDF reports) happens only when you choose to, through the app you pick.</li>
       <li>Payment reminders are local notifications. Team-change alerts: when a teammate edits the ledger, the app sends the alert text to our server on Cloudflare, which delivers it to your team's devices through Apple Push Notification service without storing it; each device's push token is kept in the ledger until that device leaves it. You can stop Mullak notifications in iOS Settings. Face ID is handled by iOS. The camera is used only when you choose to photograph a receipt, document or meter, and the photo library only gives us the photos you pick.</li>
-      <li>Contracts you import and bank messages you paste are read on your device. The app never reads your messages by itself.</li>
+      <li>Contracts you import and bank messages you paste are read on your device. We can't open your Messages app by ourselves.</li>
+      <li>Automatic recording (optional, iPhone app, Pro plan and above): if you set up an automation in Apple's Shortcuts app, your phone passes Mullak the text of messages that match the word you chose. They are read <strong>on your device</strong>: if one matches an installment, the payment is recorded in your ledger and you are notified; if we are not sure, it stays on your device until you confirm it. Delete the automation to stop it.</li>
+      <li>Daily summary (optional, Offices plan): if you turn it on, our server works out from your ledger each night the day's number and total of payments and expenses, and the number of requests and tasks, and sends it to your devices as a notification. This is automatic, and we store only the fact that the day's summary was sent.</li>
+      <li>Tenants and owners: you are responsible for the data you enter about them, and we process it on your behalf only so your ledger works. If a tenant asks for their data, a correction or deletion, they ask you; if they write to us, we pass the request to you.</li>
       <li>Transfer screenshots and expense invoices are also read on your device and are not sent anywhere to be read. The invoice photo is saved with the expense in your ledger, like the rest of your data.</li>
       <li>Siri commands are understood by Apple's Siri and answered from the data on your device. The widget hides tenant names when the app lock is on.</li>
-      <li>Subscriptions in the app are processed by Apple. We receive no personal or payment details. We only keep your plan and when it renews in your ledger, so it works on all your devices and for your team. To check that a subscription is genuine and used by one account, the app sends the purchase proof signed by Apple to our server on Cloudflare, which keeps the subscription number, the plan and its end date, linked to your account, and deletes them when you delete your account. Apple also notifies our server when something happens to a subscription (new, renewed, cancelled, refunded) with the subscription number, plan, dates, price and country, without your name or email; we use this to count subscribers. If you subscribe by bank transfer on the website, your request stores your email, your name or office name, the plan and the amount, and after activation we keep a record of the transfer (email, name or office name, plan, amount, date) as an accounting record; the transfer itself is made through your own bank, and the website never asks for or stores your bank account or card number. The website's free trial stores only its start date, so it is not repeated.</li>
-      <li>Delete any record inside the app. Delete your account inside the app (Settings › Delete my account) or on the website (“Delete account” under the menu): your account and your whole ledger, including its photos and files on Cloudflare, are permanently removed from our servers (if you are a member of someone else's team, you leave it and their ledger stays theirs). What stays after deleting the account: the start date of your website free trial, and the record of your bank transfer if you subscribed by transfer. Deleting the app removes local data only. Old iCloud data from earlier versions can be removed in Settings › [your name] › iCloud › Manage Storage › Mullak.</li>
+      <li>Subscriptions in the app are processed by Apple. We receive no personal or payment details. We only keep your plan and when it renews in your ledger, so it works on all your devices and for your team. To check that a subscription is genuine and used by one account, the app sends the purchase proof signed by Apple to our server on Cloudflare, which keeps the subscription number, the plan and its end date, linked to your account, and deletes them when you delete your account. Apple also notifies our server when something happens to a subscription (new, renewed, cancelled, refunded) with the subscription number, plan, dates, price and country, without your name or email; we use this to count subscribers. If you subscribe by bank transfer on the website, your request stores your email, your name or office name, the plan and the amount, and after activation we keep a record of the transfer (email, name or office name, plan, amount, date) as an accounting record; the transfer itself is made through your own bank, and the website never asks for or stores your bank account number. Card payment on the website is not open yet. When it opens, it will go through <a href="https://moyasar.com">Moyasar</a>, which processes your card details. We receive the payment number, amount, card type and last 4 digits, and keep them with your email, name or office name and plan as an accounting record; the full card number never reaches our server. The website's free trial stores only its start date, so it is not repeated.</li>
+      <li>Delete any record inside the app. Delete your account inside the app (Settings › Delete my account) or on the website (“Delete account” under the menu): your account and your whole ledger, including its photos and files on Cloudflare, are permanently removed from our servers (if you are a member of someone else's team, you leave it and their ledger stays theirs). What stays after deleting the account: the start date of your website free trial, the record of your payment if you subscribed on the website, kept for as long as the law requires, and the App Store subscription record Apple sends us, which has no name or email. Google removes sign-in data from its systems and backups within 180 days of account deletion. Deleting the app removes local data only. Old iCloud data from earlier versions can be removed in Settings › [your name] › iCloud › Manage Storage › Mullak.</li>
+      <li>If we contacted you and you have no account: we look in Google Maps for real-estate offices, property managers, compounds and advertised buildings to tell them about Mullak. We keep what is published there (name, address, mobile, website and rating) and a note about the contact, in Cloudflare R2 <strong>outside Saudi Arabia</strong>, seen only by us. If we don't contact a place within 30 days we erase its data and keep only its Maps place number so it isn't added again. To stop, reply to us or email us, and we stop contacting you and delete your data.</li>
+      <li>Why we use your data: your account, ledger and subscription, to carry out our agreement with you; payment records, for accounting and legal duties; step dates, cities and account protection, for our legitimate interest in improving and protecting Mullak; optional features, by your choice, and you can turn them off. We keep your account and ledger until you delete them.</li>
+      <li>Your rights under the Saudi Personal Data Protection Law: to know what we hold and why, get a copy, correct it, have it deleted, and withdraw consent. Write to us from your account's email and we reply within 30 days. If you are not satisfied, you can complain to the Saudi Data and AI Authority (SDAIA).</li>
     </ul>
     <p>Contact: <a href="mailto:mullak0609@gmail.com">mullak0609@gmail.com</a></p>
   </section>
